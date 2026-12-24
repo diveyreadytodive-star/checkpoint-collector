@@ -1,0 +1,4 @@
+collected_at,crowded1,crowded2,flag,locationNo1,locationNo2,lowPlate1,lowPlate2,plateNo1,plateNo2,predictTime1,predictTime2,predictTimeSec1,predictTimeSec2,remainSeatCnt1,remainSeatCnt2,routeDestId,routeDestName,routeId,routeName,routeTypeCd,staOrder,stateCd1,stateCd2,stationId,stationNm1,stationNm2,taglessCd1,taglessCd2,turnSeq,vehId1,vehId2
+2026-12-24T09:57:08,,,PASS,,,,,,,,,,,,,227000238,감일교차로,227000049,하남똑버스01,50,1,,,227000333,,,,,6,,
+2026-12-24T09:57:08,0,0,PASS,6,9,0,0,경기75자8644,경기75자8100,10,19,629,1205,-1,-1,227000238,감일교차로,241409006,8,30,23,0,0,227000333,둔촌동역3번출구,효죽마을입구,0,0,17,289003803,289001671
+2026-12-24T09:57:08,,,PASS,,,,,,,,,,,,,123000611,잠실광역환승센터,227000017,31,13,2,,,227000333,,,,,31,,
